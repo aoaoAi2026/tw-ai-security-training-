@@ -1,0 +1,3194 @@
+[
+  {
+    "id": 1,
+    "week": 1,
+    "day": 1,
+    "title": "Python安全编程强化",
+    "story": "特工训练营第一天，你需要掌握Python高级特性，为后续安全工具开发打下基础。",
+    "content_md": "## 学习内容\n\nPython安全编程强化（类型注解/上下文管理器/装饰器）\n\n## 实践任务\n\n用装饰器写一个函数计时器，分析日志解析函数性能",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "@",
+      "hint": "装饰器使用@符号"
+    },
+    "exp_reward": 60,
+    "coin_reward": 25,
+    "skill_point_reward": 0,
+    "difficulty": 1,
+    "estimated_minutes": 45,
+    "category": "eng"
+  },
+  {
+    "id": 2,
+    "week": 1,
+    "day": 2,
+    "title": "Python并发编程",
+    "story": "高效处理多个安全API请求是特工的基本技能。今天学习并发编程。",
+    "content_md": "## 学习内容\n\nPython并发编程（threading/multiprocessing/asyncio）\n\n## 实践任务\n\n用asyncio并发抓取多个安全API（VirusTotal/Shodan）",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "asyncio",
+      "hint": "使用asyncio库"
+    },
+    "exp_reward": 70,
+    "coin_reward": 30,
+    "skill_point_reward": 0,
+    "difficulty": 2,
+    "estimated_minutes": 60,
+    "category": "eng"
+  },
+  {
+    "id": 3,
+    "week": 1,
+    "day": 3,
+    "title": "TCP/IP协议栈深挖",
+    "story": "深入理解TCP/IP协议是网络安全的基石。今天分析TCP连接全生命周期。",
+    "content_md": "## 学习内容\n\nTCP/IP协议栈深挖（三次握手/四次挥手/滑动窗口/拥塞控制）\n\n## 实践任务\n\nWireshark抓包分析TCP连接全生命周期，标注每个标志位",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "SYN",
+      "hint": "TCP三次握手涉及SYN标志"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "eng"
+  },
+  {
+    "id": 4,
+    "week": 1,
+    "day": 4,
+    "title": "HTTP/HTTPS深入",
+    "story": "Web安全离不开HTTP协议。今天深入分析HTTP安全机制。",
+    "content_md": "## 学习内容\n\nHTTP/HTTPS深入（请求头安全/CORS/CSP/HSTS/TLS 1.3握手）\n\n## 实践任务\n\nPython requests模拟各种请求，分析安全响应头缺失情况",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "requests",
+      "hint": "使用requests库"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "eng"
+  },
+  {
+    "id": 5,
+    "week": 1,
+    "day": 5,
+    "title": "DNS安全",
+    "story": "DNS是网络基础设施的核心，也是攻击者的重点目标。",
+    "content_md": "## 学习内容\n\nDNS安全（DNS解析链/DNSSEC/DNS隧道/DGA域名）\n\n## 实践任务\n\n用scapy构造DNS查询，检测DGA域名特征",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "scapy",
+      "hint": "使用scapy库构造DNS包"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "eng"
+  },
+  {
+    "id": 6,
+    "week": 1,
+    "day": 6,
+    "title": "网络流量采集与分析",
+    "story": "掌握流量采集工具是安全分析的第一步。",
+    "content_md": "## 学习内容\n\n网络流量采集与分析（tcpdump/tshark/Zeek）\n\n## 实践任务\n\n抓取5分钟流量，用Zeek解析连接日志和协议元数据",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "zeek",
+      "hint": "使用Zeek分析流量"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "eng"
+  },
+  {
+    "id": 7,
+    "week": 1,
+    "day": 7,
+    "title": "周总结：数据采集管道",
+    "story": "第一周收官！整合所学技能，搭建完整数据采集管道。",
+    "content_md": "## 学习内容\n\n第一周知识点回顾与整合\n\n## 实践任务\n\n搭建完整数据采集管道：PCAP→Zeek解析→日志清洗→CSV落盘",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "csv",
+      "hint": "最终输出CSV文件"
+    },
+    "exp_reward": 100,
+    "coin_reward": 45,
+    "skill_point_reward": 1,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "eng"
+  },
+  {
+    "id": 8,
+    "week": 2,
+    "day": 1,
+    "title": "NumPy基础",
+    "story": "高效处理安全数据需要掌握NumPy数组操作。",
+    "content_md": "## 学习内容\n\nNumPy基础（数组操作/广播/向量化运算）\n\n## 实践任务\n\n批量处理10万条CIC-IDS流记录，用向量化做特征归一化",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "numpy",
+      "hint": "使用numpy库"
+    },
+    "exp_reward": 60,
+    "coin_reward": 25,
+    "skill_point_reward": 0,
+    "difficulty": 1,
+    "estimated_minutes": 45,
+    "category": "eng"
+  },
+  {
+    "id": 9,
+    "week": 2,
+    "day": 2,
+    "title": "Pandas进阶",
+    "story": "Pandas是安全数据分析的利器。今天学习高级技巧。",
+    "content_md": "## 学习内容\n\nPandas进阶（MultiIndex/窗口函数/高效apply）\n\n## 实践任务\n\n构建多级索引的安全日志DataFrame，做多维度聚合统计",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "pandas",
+      "hint": "使用pandas库"
+    },
+    "exp_reward": 70,
+    "coin_reward": 30,
+    "skill_point_reward": 0,
+    "difficulty": 2,
+    "estimated_minutes": 60,
+    "category": "eng"
+  },
+  {
+    "id": 10,
+    "week": 2,
+    "day": 3,
+    "title": "时间序列数据处理",
+    "story": "安全事件往往具有时间特征。今天学习时间序列处理。",
+    "content_md": "## 学习内容\n\n时间序列数据处理（重采样/滚动窗口/滞后特征）\n\n## 实践任务\n\n将秒级流量数据聚合为5分钟窗口，计算统计特征",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "resample",
+      "hint": "使用resample方法"
+    },
+    "exp_reward": 70,
+    "coin_reward": 30,
+    "skill_point_reward": 0,
+    "difficulty": 2,
+    "estimated_minutes": 60,
+    "category": "eng"
+  },
+  {
+    "id": 11,
+    "week": 2,
+    "day": 4,
+    "title": "安全数据集全景",
+    "story": "了解主流安全数据集是开展研究的基础。",
+    "content_md": "## 学习内容\n\n安全数据集全景（CIC-IDS/UNSW-NB15/CTU-13/Bot-IoT）\n\n## 实践任务\n\n下载3个数据集，统一格式，做探索性数据分析(EDA)",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "EDA",
+      "hint": "完成探索性数据分析"
+    },
+    "exp_reward": 70,
+    "coin_reward": 30,
+    "skill_point_reward": 0,
+    "difficulty": 2,
+    "estimated_minutes": 60,
+    "category": "eng"
+  },
+  {
+    "id": 12,
+    "week": 2,
+    "day": 5,
+    "title": "安全数据清洗实战",
+    "story": "数据质量决定模型效果。今天学习数据清洗技巧。",
+    "content_md": "## 学习内容\n\n安全数据清洗实战（缺失值/异常值/标签噪声/数据泄漏）\n\n## 实践任务\n\n检测CIC-IDS中的标签噪声和数据泄漏问题",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "清洗",
+      "hint": "完成数据清洗"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "eng"
+  },
+  {
+    "id": 13,
+    "week": 2,
+    "day": 6,
+    "title": "文本数据处理",
+    "story": "日志分析离不开文本处理。今天学习正则和NER。",
+    "content_md": "## 学习内容\n\n文本数据处理（正则/分词/NER在安全日志中的应用）\n\n## 实践任务\n\n从syslog/auth.log中用正则提取IP/用户名/时间戳/操作类型",
+    "check_pattern": {
+      "type": "regex",
+      "pattern": "\\d{1,3}\\.\\d{1,3}\\.\\d{1,3}\\.\\d{1,3}",
+      "hint": "正则匹配IP地址"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "eng"
+  },
+  {
+    "id": 14,
+    "week": 2,
+    "day": 7,
+    "title": "周总结：数据处理Pipeline",
+    "story": "第二周收官！构建完整的数据处理流水线。",
+    "content_md": "## 学习内容\n\n第二周知识点回顾与整合\n\n## 实践任务\n\n构建安全数据集处理Pipeline：加载→清洗→特征提取→存储",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "Pipeline",
+      "hint": "构建Pipeline"
+    },
+    "exp_reward": 100,
+    "coin_reward": 45,
+    "skill_point_reward": 1,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "eng"
+  },
+  {
+    "id": 15,
+    "week": 3,
+    "day": 1,
+    "title": "线性代数回顾",
+    "story": "机器学习离不开线性代数。今天回顾核心概念。",
+    "content_md": "## 学习内容\n\n线性代数回顾（向量/矩阵/特征值/SVD）\n\n## 实践任务\n\n用SVD对网络流量矩阵做降维，解释主成分含义",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "SVD",
+      "hint": "使用SVD降维"
+    },
+    "exp_reward": 60,
+    "coin_reward": 25,
+    "skill_point_reward": 0,
+    "difficulty": 1,
+    "estimated_minutes": 45,
+    "category": "eng"
+  },
+  {
+    "id": 16,
+    "week": 3,
+    "day": 2,
+    "title": "概率论基础",
+    "story": "理解概率是异常检测的理论基础。",
+    "content_md": "## 学习内容\n\n概率论基础（贝叶斯定理/条件概率/随机变量）\n\n## 实践任务\n\n用贝叶斯公式计算给定特征该流量为攻击的概率",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "贝叶斯",
+      "hint": "应用贝叶斯定理"
+    },
+    "exp_reward": 70,
+    "coin_reward": 30,
+    "skill_point_reward": 0,
+    "difficulty": 2,
+    "estimated_minutes": 60,
+    "category": "eng"
+  },
+  {
+    "id": 17,
+    "week": 3,
+    "day": 3,
+    "title": "统计分布",
+    "story": "攻击流量往往呈现特定分布特征。",
+    "content_md": "## 学习内容\n\n统计分布（高斯分布/泊松分布/幂律分布）\n\n## 实践任务\n\n分析DDoS攻击流量的分布特征，拟合分布曲线",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "分布",
+      "hint": "分析流量分布"
+    },
+    "exp_reward": 70,
+    "coin_reward": 30,
+    "skill_point_reward": 0,
+    "difficulty": 2,
+    "estimated_minutes": 60,
+    "category": "eng"
+  },
+  {
+    "id": 18,
+    "week": 3,
+    "day": 4,
+    "title": "假设检验与统计推断",
+    "story": "科学判断攻击与正常流量的差异。",
+    "content_md": "## 学习内容\n\n假设检验与统计推断（t检验/卡方检验/KS检验）\n\n## 实践任务\n\n用KS检验判断正常流量和攻击流量的统计分布差异",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "KS",
+      "hint": "使用KS检验"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "eng"
+  },
+  {
+    "id": 19,
+    "week": 3,
+    "day": 5,
+    "title": "统计异常检测",
+    "story": "用统计方法检测异常是经典且有效的手段。",
+    "content_md": "## 学习内容\n\n统计异常检测（Z-Score/IQR/MAD/箱线图）\n\n## 实践任务\n\n基于Z-Score实现端口扫描实时检测器",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "Z-Score",
+      "hint": "使用Z-Score方法"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "eng"
+  },
+  {
+    "id": 20,
+    "week": 3,
+    "day": 6,
+    "title": "基线建立与自适应阈值",
+    "story": "动态基线比静态阈值更适应真实环境。",
+    "content_md": "## 学习内容\n\n基线建立与自适应阈值（EWMA/动态基线）\n\n## 实践任务\n\n用指数加权移动平均建立流量动态基线，检测偏离",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "EWMA",
+      "hint": "使用EWMA方法"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "eng"
+  },
+  {
+    "id": 21,
+    "week": 3,
+    "day": 7,
+    "title": "阶段总结：统计基线检测",
+    "story": "第一阶段完成！输出统计基线检测报告。",
+    "content_md": "## 学习内容\n\n第一阶段（第1-3周）知识点整合\n\n## 实践任务\n\n输出统计基线检测报告：阈值法+IQR+EWMA三种方法对比",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "报告",
+      "hint": "输出检测报告"
+    },
+    "exp_reward": 100,
+    "coin_reward": 45,
+    "skill_point_reward": 1,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "eng"
+  },
+  {
+    "id": 22,
+    "week": 4,
+    "day": 1,
+    "title": "网络流量特征工程",
+    "story": "特征决定模型上限。今天学习流量特征提取。",
+    "content_md": "## 学习内容\n\n网络流量特征工程（包级/流级/会话级特征）\n\n## 实践任务\n\n从原始pcap提取80+维统计特征（包大小/间隔/标志位比例）",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "特征",
+      "hint": "提取流量特征"
+    },
+    "exp_reward": 70,
+    "coin_reward": 30,
+    "skill_point_reward": 0,
+    "difficulty": 2,
+    "estimated_minutes": 60,
+    "category": "anal"
+  },
+  {
+    "id": 23,
+    "week": 4,
+    "day": 2,
+    "title": "时序特征工程",
+    "story": "时序特征能揭示攻击的时间模式。",
+    "content_md": "## 学习内容\n\n时序特征工程（季节性分解/自相关/频域特征）\n\n## 实践任务\n\n提取流量时序的FFT特征，发现DDoS的周期性模式",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "FFT",
+      "hint": "使用FFT提取频域特征"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "anal"
+  },
+  {
+    "id": 24,
+    "week": 4,
+    "day": 3,
+    "title": "文本特征工程",
+    "story": "Web攻击检测需要文本特征。",
+    "content_md": "## 学习内容\n\n文本特征工程（TF-IDF/Word2Vec/CountVectorizer）\n\n## 实践任务\n\n对HTTP请求payload做TF-IDF，用于Web攻击检测",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "TF-IDF",
+      "hint": "使用TF-IDF"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "anal"
+  },
+  {
+    "id": 25,
+    "week": 4,
+    "day": 4,
+    "title": "特征编码",
+    "story": "不同编码方式影响模型效果。",
+    "content_md": "## 学习内容\n\n特征编码（One-Hot/Label/目标编码/频数编码）\n\n## 实践任务\n\n对协议类型/端口号等类别特征做多种编码对比",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "编码",
+      "hint": "完成特征编码"
+    },
+    "exp_reward": 70,
+    "coin_reward": 30,
+    "skill_point_reward": 0,
+    "difficulty": 2,
+    "estimated_minutes": 60,
+    "category": "anal"
+  },
+  {
+    "id": 26,
+    "week": 4,
+    "day": 5,
+    "title": "特征选择",
+    "story": "选择关键特征能提升模型效率。",
+    "content_md": "## 学习内容\n\n特征选择（过滤法/包裹法/嵌入法）\n\n## 实践任务\n\n用互信息+RFE+L1正则对IDS特征排序，选出Top20",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "RFE",
+      "hint": "使用RFE特征选择"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "anal"
+  },
+  {
+    "id": 27,
+    "week": 4,
+    "day": 6,
+    "title": "特征降维",
+    "story": "降维有助于可视化和模型训练。",
+    "content_md": "## 学习内容\n\n特征降维（PCA/t-SNE/UMAP）\n\n## 实践任务\n\n将80维流量特征降到2D可视化，观察攻击聚类的分离度",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "PCA",
+      "hint": "使用PCA降维"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "anal"
+  },
+  {
+    "id": 28,
+    "week": 4,
+    "day": 7,
+    "title": "周总结：特征工程Pipeline",
+    "story": "第四周收官！自动化特征工程流程。",
+    "content_md": "## 学习内容\n\n第四周知识点回顾\n\n## 实践任务\n\n自动化特征工程Pipeline：原始数据→特征生成→选择→降维",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "Pipeline",
+      "hint": "构建特征工程Pipeline"
+    },
+    "exp_reward": 100,
+    "coin_reward": 45,
+    "skill_point_reward": 1,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "anal"
+  },
+  {
+    "id": 29,
+    "week": 5,
+    "day": 1,
+    "title": "matplotlib/seaborn实战",
+    "story": "可视化是数据分析的重要技能。",
+    "content_md": "## 学习内容\n\nmatplotlib/seaborn实战（子图/样式/热力图/小提琴图）\n\n## 实践任务\n\n绘制CIC-IDS多维度分布图：协议/端口/包大小/持续时间",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "matplotlib",
+      "hint": "使用matplotlib绑图"
+    },
+    "exp_reward": 60,
+    "coin_reward": 25,
+    "skill_point_reward": 0,
+    "difficulty": 1,
+    "estimated_minutes": 45,
+    "category": "anal"
+  },
+  {
+    "id": 30,
+    "week": 5,
+    "day": 2,
+    "title": "交互式可视化",
+    "story": "交互式图表更适合探索性分析。",
+    "content_md": "## 学习内容\n\n交互式可视化（Plotly/Bokeh）\n\n## 实践任务\n\n用Plotly做可交互的网络流量时序图和攻击分布地图",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "plotly",
+      "hint": "使用Plotly"
+    },
+    "exp_reward": 70,
+    "coin_reward": 30,
+    "skill_point_reward": 0,
+    "difficulty": 2,
+    "estimated_minutes": 60,
+    "category": "anal"
+  },
+  {
+    "id": 31,
+    "week": 5,
+    "day": 3,
+    "title": "安全仪表盘基础",
+    "story": "仪表盘是安全运营的核心工具。",
+    "content_md": "## 学习内容\n\n安全仪表盘基础（实时数据流可视化）\n\n## 实践任务\n\n用Streamlit搭建安全数据探索仪表盘",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "streamlit",
+      "hint": "使用Streamlit"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "anal"
+  },
+  {
+    "id": 32,
+    "week": 5,
+    "day": 4,
+    "title": "网络图可视化",
+    "story": "网络拓扑可视化有助于理解攻击路径。",
+    "content_md": "## 学习内容\n\n网络图可视化（NetworkX/力导向图）\n\n## 实践任务\n\n可视化目标网络的IP通信关系图，标注攻击源",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "networkx",
+      "hint": "使用NetworkX"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "anal"
+  },
+  {
+    "id": 33,
+    "week": 5,
+    "day": 5,
+    "title": "时间线可视化",
+    "story": "攻击时间线可视化揭示攻击序列。",
+    "content_md": "## 学习内容\n\n时间线可视化（事件序列/甘特图/水印图）\n\n## 实践任务\n\n可视化一次多步攻击的时间线（扫描→漏洞利用→横向移动→数据窃取）",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "时间线",
+      "hint": "绘制攻击时间线"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "anal"
+  },
+  {
+    "id": 34,
+    "week": 5,
+    "day": 6,
+    "title": "日志异常模式可视化",
+    "story": "可视化异常检测模型的决策边界。",
+    "content_md": "## 学习内容\n\n日志异常模式可视化（PCA投影/异常分数分布）\n\n## 实践任务\n\n用PCA+散点图展示异常检测模型的决策边界",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "PCA",
+      "hint": "使用PCA投影可视化"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "anal"
+  },
+  {
+    "id": 35,
+    "week": 5,
+    "day": 7,
+    "title": "阶段总结：EDA报告",
+    "story": "第二阶段完成！输出完整EDA报告。",
+    "content_md": "## 学习内容\n\n第二阶段（第4-5周）知识点整合\n\n## 实践任务\n\n输出一份完整的安全数据EDA报告（含10+可视化图表）",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "EDA",
+      "hint": "输出EDA报告"
+    },
+    "exp_reward": 100,
+    "coin_reward": 45,
+    "skill_point_reward": 1,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "anal"
+  },
+  {
+    "id": 36,
+    "week": 6,
+    "day": 1,
+    "title": "机器学习全景",
+    "story": "进入ML阶段！先了解各种学习范式。",
+    "content_md": "## 学习内容\n\n机器学习全景（监督/无监督/半监督/强化/迁移学习）\n\n## 实践任务\n\n梳理5种学习范式在安全领域的应用场景",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "监督",
+      "hint": "梳理学习范式"
+    },
+    "exp_reward": 60,
+    "coin_reward": 25,
+    "skill_point_reward": 0,
+    "difficulty": 1,
+    "estimated_minutes": 45,
+    "category": "ai"
+  },
+  {
+    "id": 37,
+    "week": 6,
+    "day": 2,
+    "title": "数据预处理Pipeline",
+    "story": "构建可复用的预处理流程。",
+    "content_md": "## 学习内容\n\n数据预处理Pipeline（sklearn Pipeline/ColumnTransformer）\n\n## 实践任务\n\n构建可复用的流量数据预处理Pipeline",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "Pipeline",
+      "hint": "使用sklearn Pipeline"
+    },
+    "exp_reward": 70,
+    "coin_reward": 30,
+    "skill_point_reward": 0,
+    "difficulty": 2,
+    "estimated_minutes": 60,
+    "category": "ai"
+  },
+  {
+    "id": 38,
+    "week": 6,
+    "day": 3,
+    "title": "逻辑回归",
+    "story": "逻辑回归是分类的基础模型。",
+    "content_md": "## 学习内容\n\n逻辑回归（Sigmoid/梯度下降/正则化）\n\n## 实践任务\n\n用逻辑回归做二分类：DDoS流量vs正常流量",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "LogisticRegression",
+      "hint": "使用逻辑回归"
+    },
+    "exp_reward": 70,
+    "coin_reward": 30,
+    "skill_point_reward": 0,
+    "difficulty": 2,
+    "estimated_minutes": 60,
+    "category": "ai"
+  },
+  {
+    "id": 39,
+    "week": 6,
+    "day": 4,
+    "title": "SVM",
+    "story": "SVM在高维数据上表现优异。",
+    "content_md": "## 学习内容\n\nSVM（核函数/软间隔/多分类策略）\n\n## 实践任务\n\n用SVM(RBF核)做CIC-IDS多类攻击分类",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "SVM",
+      "hint": "使用SVM分类"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "ai"
+  },
+  {
+    "id": 40,
+    "week": 6,
+    "day": 5,
+    "title": "KNN & 朴素贝叶斯",
+    "story": "对比简单分类器的效果。",
+    "content_md": "## 学习内容\n\nKNN & 朴素贝叶斯\n\n## 实践任务\n\n对比KNN/Naive Bayes在高维流量数据上的分类效率",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "KNN",
+      "hint": "使用KNN分类"
+    },
+    "exp_reward": 70,
+    "coin_reward": 30,
+    "skill_point_reward": 0,
+    "difficulty": 2,
+    "estimated_minutes": 60,
+    "category": "ai"
+  },
+  {
+    "id": 41,
+    "week": 6,
+    "day": 6,
+    "title": "类别不平衡处理",
+    "story": "攻击样本稀少是常见问题。",
+    "content_md": "## 学习内容\n\n类别不平衡处理（SMOTE/ADASYN/代价敏感/阈值移动）\n\n## 实践任务\n\n处理IDS中0.1%攻击样本的不平衡问题，对比5种方法",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "SMOTE",
+      "hint": "使用SMOTE处理不平衡"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "ai"
+  },
+  {
+    "id": 42,
+    "week": 6,
+    "day": 7,
+    "title": "周总结：分类器对比实验",
+    "story": "第六周收官！全面对比分类器效果。",
+    "content_md": "## 学习内容\n\n第六周知识点回顾\n\n## 实践任务\n\n4种分类器+4种不平衡处理=16个组合对比实验报告",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "报告",
+      "hint": "输出对比实验报告"
+    },
+    "exp_reward": 100,
+    "coin_reward": 45,
+    "skill_point_reward": 1,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "ai"
+  },
+  {
+    "id": 43,
+    "week": 7,
+    "day": 1,
+    "title": "决策树原理",
+    "story": "决策树是集成学习的基础。",
+    "content_md": "## 学习内容\n\n决策树原理（ID3/C4.5/CART/剪枝策略）\n\n## 实践任务\n\n手写信息增益计算，构建简单决策树入侵检测器",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "信息增益",
+      "hint": "计算信息增益"
+    },
+    "exp_reward": 70,
+    "coin_reward": 30,
+    "skill_point_reward": 0,
+    "difficulty": 2,
+    "estimated_minutes": 60,
+    "category": "ai"
+  },
+  {
+    "id": 44,
+    "week": 7,
+    "day": 2,
+    "title": "随机森林",
+    "story": "随机森林是强大的集成方法。",
+    "content_md": "## 学习内容\n\n随机森林（Bagging/特征随机/OOB误差）\n\n## 实践任务\n\nsklearn RandomForest做CIC-IDS多分类，分析OOB误差",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "RandomForest",
+      "hint": "使用随机森林"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "ai"
+  },
+  {
+    "id": 45,
+    "week": 7,
+    "day": 3,
+    "title": "梯度提升",
+    "story": "GBDT是目前最强大的传统ML方法。",
+    "content_md": "## 学习内容\n\n梯度提升（XGBoost/LightGBM/CatBoost）\n\n## 实践任务\n\n三类GBDT在IDS上的全面对比：F1/训练时间/内存",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "XGBoost",
+      "hint": "使用XGBoost"
+    },
+    "exp_reward": 90,
+    "coin_reward": 40,
+    "skill_point_reward": 0,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "ai"
+  },
+  {
+    "id": 46,
+    "week": 7,
+    "day": 4,
+    "title": "模型解释性",
+    "story": "理解模型决策很重要。",
+    "content_md": "## 学习内容\n\n模型解释性（SHAP/LIME/Partial Dependence）\n\n## 实践任务\n\n用SHAP分析什么特征让XGBoost判定这是DDoS",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "SHAP",
+      "hint": "使用SHAP解释模型"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "ai"
+  },
+  {
+    "id": 47,
+    "week": 7,
+    "day": 5,
+    "title": "交叉验证与超参数优化",
+    "story": "调参是提升模型的关键。",
+    "content_md": "## 学习内容\n\n交叉验证与超参数优化（Grid/Random/Bayesian Search）\n\n## 实践任务\n\n用Optuna做贝叶斯超参搜索，提升GBDT的F1到最优",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "Optuna",
+      "hint": "使用Optuna调参"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "ai"
+  },
+  {
+    "id": 48,
+    "week": 7,
+    "day": 6,
+    "title": "模型校准与阈值优化",
+    "story": "优化阈值平衡误报和漏报。",
+    "content_md": "## 学习内容\n\n模型校准与阈值优化（概率校准/阈值搜索）\n\n## 实践任务\n\n优化分类阈值使误报率<1%且召回率>95%",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "阈值",
+      "hint": "优化分类阈值"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "ai"
+  },
+  {
+    "id": 49,
+    "week": 7,
+    "day": 7,
+    "title": "周总结：ML实验报告",
+    "story": "第七周收官！输出完整ML实验报告。",
+    "content_md": "## 学习内容\n\n第七周知识点整合\n\n## 实践任务\n\n完整ML实验报告：数据→特征→模型→调优→解释→结论",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "报告",
+      "hint": "输出ML实验报告"
+    },
+    "exp_reward": 100,
+    "coin_reward": 45,
+    "skill_point_reward": 1,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "ai"
+  },
+  {
+    "id": 50,
+    "week": 8,
+    "day": 1,
+    "title": "聚类算法",
+    "story": "聚类可以发现未知攻击模式。",
+    "content_md": "## 学习内容\n\n聚类算法（K-Means/DBSCAN/HDBSCAN）\n\n## 实践任务\n\n用DBSCAN对网络流量聚类，发现未知攻击模式",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "DBSCAN",
+      "hint": "使用DBSCAN聚类"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "ai"
+  },
+  {
+    "id": 51,
+    "week": 8,
+    "day": 2,
+    "title": "孤立森林",
+    "story": "孤立森林是高效的异常检测算法。",
+    "content_md": "## 学习内容\n\n孤立森林（Isolation Forest）原理与实战\n\n## 实践任务\n\n手写简化版iForest，理解随机分割+路径长度",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "IsolationForest",
+      "hint": "使用孤立森林"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "ai"
+  },
+  {
+    "id": 52,
+    "week": 8,
+    "day": 3,
+    "title": "One-Class SVM & LOF",
+    "story": "只用正常数据训练异常检测器。",
+    "content_md": "## 学习内容\n\nOne-Class SVM & Local Outlier Factor (LOF)\n\n## 实践任务\n\n只用正常流量训练OC-SVM，检测Novelty异常",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "OneClassSVM",
+      "hint": "使用One-Class SVM"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "ai"
+  },
+  {
+    "id": 53,
+    "week": 8,
+    "day": 4,
+    "title": "时序异常检测",
+    "story": "时序数据有特殊的异常检测方法。",
+    "content_md": "## 学习内容\n\n时序异常检测（STL分解/Prophet/Matrix Profile）\n\n## 实践任务\n\n用Prophet检测DDoS流量中的异常时间点",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "Prophet",
+      "hint": "使用Prophet检测异常"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "ai"
+  },
+  {
+    "id": 54,
+    "week": 8,
+    "day": 5,
+    "title": "异常检测评估指标",
+    "story": "异常检测需要特殊的评估指标。",
+    "content_md": "## 学习内容\n\n异常检测评估指标（Precision@K/Range-based指标）\n\n## 实践任务\n\n理解为什么传统的Precision/Recall在异常检测中有偏差",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "Precision",
+      "hint": "理解评估指标"
+    },
+    "exp_reward": 70,
+    "coin_reward": 30,
+    "skill_point_reward": 0,
+    "difficulty": 2,
+    "estimated_minutes": 60,
+    "category": "ai"
+  },
+  {
+    "id": 55,
+    "week": 8,
+    "day": 6,
+    "title": "SSH暴力破解检测器",
+    "story": "综合运用所学构建端到端检测器。",
+    "content_md": "## 学习内容\n\nSSH暴力破解检测综合实战\n\n## 实践任务\n\n特征提取→异常检测→实时告警，综合对比3种算法",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "SSH",
+      "hint": "检测SSH暴力破解"
+    },
+    "exp_reward": 90,
+    "coin_reward": 40,
+    "skill_point_reward": 0,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "ai"
+  },
+  {
+    "id": 56,
+    "week": 8,
+    "day": 7,
+    "title": "阶段总结：异常检测报告",
+    "story": "第三阶段完成！输出异常检测专题报告。",
+    "content_md": "## 学习内容\n\n第三阶段（第6-8周）知识点整合\n\n## 实践任务\n\n输出异常检测专题报告：无监督vs统计vs时序三种范式对比",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "报告",
+      "hint": "输出异常检测报告"
+    },
+    "exp_reward": 100,
+    "coin_reward": 45,
+    "skill_point_reward": 1,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "ai"
+  },
+  {
+    "id": 57,
+    "week": 9,
+    "day": 1,
+    "title": "神经网络原理",
+    "story": "进入深度学习阶段！先理解神经网络基础。",
+    "content_md": "## 学习内容\n\n神经网络原理（前向/反向传播/链式法则/梯度下降）\n\n## 实践任务\n\n手写3层MLP的NumPy实现（不要框架），在MNIST上验证",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "numpy",
+      "hint": "用NumPy手写MLP"
+    },
+    "exp_reward": 90,
+    "coin_reward": 40,
+    "skill_point_reward": 0,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "ai"
+  },
+  {
+    "id": 58,
+    "week": 9,
+    "day": 2,
+    "title": "PyTorch入门",
+    "story": "PyTorch是深度学习的主流框架。",
+    "content_md": "## 学习内容\n\nPyTorch入门（Tensor/AutoGrad/nn.Module/DataLoader）\n\n## 实践任务\n\n用PyTorch重写MLP，对比手写版的速度和准确率",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "pytorch",
+      "hint": "使用PyTorch"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "ai"
+  },
+  {
+    "id": 59,
+    "week": 9,
+    "day": 3,
+    "title": "优化器与正则化",
+    "story": "优化技巧决定训练效果。",
+    "content_md": "## 学习内容\n\n优化器与正则化（Adam/SGD/Dropout/BatchNorm/Weight Decay）\n\n## 实践任务\n\n对比6种优化器+4种正则化组合对IDS分类的影响",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "Adam",
+      "hint": "使用Adam优化器"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "ai"
+  },
+  {
+    "id": 60,
+    "week": 9,
+    "day": 4,
+    "title": "激活函数与初始化",
+    "story": "正确初始化避免梯度问题。",
+    "content_md": "## 学习内容\n\n激活函数与初始化（ReLU/GELU/Swish/Xavier/Kaiming）\n\n## 实践任务\n\n实验不同激活函数下的梯度消失/爆炸问题",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "ReLU",
+      "hint": "使用ReLU激活函数"
+    },
+    "exp_reward": 70,
+    "coin_reward": 30,
+    "skill_point_reward": 0,
+    "difficulty": 2,
+    "estimated_minutes": 60,
+    "category": "ai"
+  },
+  {
+    "id": 61,
+    "week": 9,
+    "day": 5,
+    "title": "学习率调度与早停",
+    "story": "学习率调度提升收敛速度。",
+    "content_md": "## 学习内容\n\n学习率调度与早停（Step/Cosine/CyclicLR/EarlyStopping）\n\n## 实践任务\n\n用CosineAnnealing+Warmup训练技巧提升收敛速度",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "Cosine",
+      "hint": "使用Cosine学习率调度"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "ai"
+  },
+  {
+    "id": 62,
+    "week": 9,
+    "day": 6,
+    "title": "MLP入侵检测实战",
+    "story": "用MLP解决实际安全问题。",
+    "content_md": "## 学习内容\n\nMLP入侵检测实战\n\n## 实践任务\n\n用PyTorch搭建3层MLP，在CIC-IDS上完成多分类",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "MLP",
+      "hint": "搭建MLP模型"
+    },
+    "exp_reward": 90,
+    "coin_reward": 40,
+    "skill_point_reward": 0,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "ai"
+  },
+  {
+    "id": 63,
+    "week": 9,
+    "day": 7,
+    "title": "周总结：MLP vs 传统ML",
+    "story": "第九周收官！对比MLP和传统ML效果。",
+    "content_md": "## 学习内容\n\n第九周知识点整合\n\n## 实践任务\n\nMLP vs 传统ML（RF/XGBoost）在IDS上的性能对比报告",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "对比",
+      "hint": "输出对比报告"
+    },
+    "exp_reward": 100,
+    "coin_reward": 45,
+    "skill_point_reward": 1,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "ai"
+  },
+  {
+    "id": 64,
+    "week": 10,
+    "day": 1,
+    "title": "CNN原理",
+    "story": "CNN是图像处理的核心架构。",
+    "content_md": "## 学习内容\n\nCNN原理（卷积/池化/通道/感受野）\n\n## 实践任务\n\n手写conv2d前向传播，理解参数共享和稀疏连接",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "conv",
+      "hint": "理解卷积操作"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "ai"
+  },
+  {
+    "id": 65,
+    "week": 10,
+    "day": 2,
+    "title": "CNN经典架构",
+    "story": "学习经典CNN架构设计思想。",
+    "content_md": "## 学习内容\n\nCNN经典架构（LeNet/VGG/ResNet/Inception）\n\n## 实践任务\n\n理解跳跃连接/瓶颈层/深度可分离卷积的设计思想",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "ResNet",
+      "hint": "学习ResNet架构"
+    },
+    "exp_reward": 70,
+    "coin_reward": 30,
+    "skill_point_reward": 0,
+    "difficulty": 2,
+    "estimated_minutes": 60,
+    "category": "ai"
+  },
+  {
+    "id": 66,
+    "week": 10,
+    "day": 3,
+    "title": "CNN恶意软件图像分类",
+    "story": "将恶意软件转为图像进行分类。",
+    "content_md": "## 学习内容\n\nCNN恶意软件图像分类（Malimg）\n\n## 实践任务\n\n将PE文件转为灰度图→ResNet18训练→恶意软件家族分类",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "ResNet",
+      "hint": "使用ResNet分类"
+    },
+    "exp_reward": 90,
+    "coin_reward": 40,
+    "skill_point_reward": 0,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "ai"
+  },
+  {
+    "id": 67,
+    "week": 10,
+    "day": 4,
+    "title": "1D-CNN网络流量分类",
+    "story": "1D-CNN适合处理序列数据。",
+    "content_md": "## 学习内容\n\n1D-CNN网络流量分类\n\n## 实践任务\n\n用1D-CNN对网络流时间序列做端到端分类",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "1D-CNN",
+      "hint": "使用1D-CNN"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "ai"
+  },
+  {
+    "id": 68,
+    "week": 10,
+    "day": 5,
+    "title": "RNN/LSTM原理",
+    "story": "LSTM适合处理时序数据。",
+    "content_md": "## 学习内容\n\nRNN/LSTM原理（循环状态/门控/梯度消失/BPTT）\n\n## 实践任务\n\n手写LSTM门的计算，理解遗忘门/输入门/输出门",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "LSTM",
+      "hint": "理解LSTM门控机制"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "ai"
+  },
+  {
+    "id": 69,
+    "week": 10,
+    "day": 6,
+    "title": "LSTM流量预测与异常检测",
+    "story": "用LSTM预测流量并检测异常。",
+    "content_md": "## 学习内容\n\nLSTM流量预测与异常检测\n\n## 实践任务\n\nLSTM预测网络流量趋势→残差分析→异常信号检测",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "LSTM",
+      "hint": "使用LSTM预测"
+    },
+    "exp_reward": 90,
+    "coin_reward": 40,
+    "skill_point_reward": 0,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "ai"
+  },
+  {
+    "id": 70,
+    "week": 10,
+    "day": 7,
+    "title": "周总结：CNN vs LSTM",
+    "story": "第十周收官！对比CNN和LSTM适用场景。",
+    "content_md": "## 学习内容\n\n第十周知识点整合\n\n## 实践任务\n\nCNN vs LSTM 在安全和网络场景下的适用性对比",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "对比",
+      "hint": "输出对比分析"
+    },
+    "exp_reward": 100,
+    "coin_reward": 45,
+    "skill_point_reward": 1,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "ai"
+  },
+  {
+    "id": 71,
+    "week": 11,
+    "day": 1,
+    "title": "AutoEncoder原理",
+    "story": "自编码器可用于异常检测。",
+    "content_md": "## 学习内容\n\nAutoEncoder原理（编码器/解码器/重构误差/瓶颈层）\n\n## 实践任务\n\n搭建浅层AE，对正常流量学习压缩表示",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "AutoEncoder",
+      "hint": "搭建自编码器"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "ai"
+  },
+  {
+    "id": 72,
+    "week": 11,
+    "day": 2,
+    "title": "变分自编码器VAE",
+    "story": "VAE可以生成新数据。",
+    "content_md": "## 学习内容\n\n变分自编码器 (VAE)\n\n## 实践任务\n\nVAE生成网络流量模拟数据，评估生成质量",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "VAE",
+      "hint": "使用VAE生成数据"
+    },
+    "exp_reward": 90,
+    "coin_reward": 40,
+    "skill_point_reward": 0,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "ai"
+  },
+  {
+    "id": 73,
+    "week": 11,
+    "day": 3,
+    "title": "去噪/稀疏/收缩自编码器",
+    "story": "不同AE变体有不同用途。",
+    "content_md": "## 学习内容\n\n去噪/稀疏/收缩自编码器\n\n## 实践任务\n\n对比3种AE变体在异常检测上的重构误差分布",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "AE",
+      "hint": "对比AE变体"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "ai"
+  },
+  {
+    "id": 74,
+    "week": 11,
+    "day": 4,
+    "title": "AE异常检测实战",
+    "story": "用AE检测未知攻击。",
+    "content_md": "## 学习内容\n\nAE异常检测实战：异常流量识别\n\n## 实践任务\n\n仅用正常流量训练AE→重构误差阈值→检测未知攻击",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "重构误差",
+      "hint": "使用重构误差检测"
+    },
+    "exp_reward": 90,
+    "coin_reward": 40,
+    "skill_point_reward": 0,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "ai"
+  },
+  {
+    "id": 75,
+    "week": 11,
+    "day": 5,
+    "title": "GAN基础",
+    "story": "GAN是强大的生成模型。",
+    "content_md": "## 学习内容\n\nGAN基础（生成器/判别器/对抗训练）\n\n## 实践任务\n\n训练一个DCGAN生成MNIST图像，理解博弈过程",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "GAN",
+      "hint": "训练GAN"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "ai"
+  },
+  {
+    "id": 76,
+    "week": 11,
+    "day": 6,
+    "title": "GAN安全应用",
+    "story": "GAN可用于攻击和防御。",
+    "content_md": "## 学习内容\n\nGAN在安全中的应用（恶意样本生成/流量生成/绕过检测）\n\n## 实践任务\n\n用GAN生成对抗性流量样本，测试IDS的检测率",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "GAN",
+      "hint": "用GAN生成对抗样本"
+    },
+    "exp_reward": 90,
+    "coin_reward": 40,
+    "skill_point_reward": 0,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "ai"
+  },
+  {
+    "id": 77,
+    "week": 11,
+    "day": 7,
+    "title": "周总结：AE/GAN能力边界",
+    "story": "第十一周收官！分析生成模型能力边界。",
+    "content_md": "## 学习内容\n\n第十一周知识点整合\n\n## 实践任务\n\nAE/GAN在安全检测和攻防中的能力边界分析",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "分析",
+      "hint": "输出能力边界分析"
+    },
+    "exp_reward": 100,
+    "coin_reward": 45,
+    "skill_point_reward": 1,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "ai"
+  },
+  {
+    "id": 78,
+    "week": 12,
+    "day": 1,
+    "title": "图论基础",
+    "story": "图论是GNN的基础。",
+    "content_md": "## 学习内容\n\n图论基础（邻接矩阵/度/中心性/PageRank/社区发现）\n\n## 实践任务\n\n构建网络通信拓扑图，分析关键节点和攻击路径",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "PageRank",
+      "hint": "使用PageRank分析"
+    },
+    "exp_reward": 70,
+    "coin_reward": 30,
+    "skill_point_reward": 0,
+    "difficulty": 2,
+    "estimated_minutes": 60,
+    "category": "ai"
+  },
+  {
+    "id": 79,
+    "week": 12,
+    "day": 2,
+    "title": "GNN原理",
+    "story": "GNN处理图结构数据。",
+    "content_md": "## 学习内容\n\nGNN原理（消息传递/图卷积GCN/GraphSAGE）\n\n## 实践任务\n\n手写GCN层的前向传播，理解邻居聚合机制",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "GCN",
+      "hint": "理解GCN原理"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "ai"
+  },
+  {
+    "id": 80,
+    "week": 12,
+    "day": 3,
+    "title": "GNN攻击检测",
+    "story": "用GNN分析网络攻击。",
+    "content_md": "## 学习内容\n\nGNN攻击检测：网络入侵图分析\n\n## 实践任务\n\n将流量日志转为主机通信图→GCN节点分类→检测被攻击主机",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "GCN",
+      "hint": "使用GCN检测攻击"
+    },
+    "exp_reward": 90,
+    "coin_reward": 40,
+    "skill_point_reward": 0,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "ai"
+  },
+  {
+    "id": 81,
+    "week": 12,
+    "day": 4,
+    "title": "Transformer原理",
+    "story": "Transformer是现代NLP的核心。",
+    "content_md": "## 学习内容\n\nTransformer原理（Self-Attention/Multi-Head/位置编码）\n\n## 实践任务\n\n手写Scaled Dot-Product Attention，理解Q/K/V",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "Attention",
+      "hint": "理解Attention机制"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "ai"
+  },
+  {
+    "id": 82,
+    "week": 12,
+    "day": 5,
+    "title": "Transformer安全文本应用",
+    "story": "用Transformer检测Web攻击。",
+    "content_md": "## 学习内容\n\nTransformer在安全文本中的应用\n\n## 实践任务\n\n用Transformer编码HTTP请求payload，检测Web攻击",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "Transformer",
+      "hint": "使用Transformer编码"
+    },
+    "exp_reward": 90,
+    "coin_reward": 40,
+    "skill_point_reward": 0,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "ai"
+  },
+  {
+    "id": 83,
+    "week": 12,
+    "day": 6,
+    "title": "预训练模型BERT/SecBERT",
+    "story": "预训练模型提升安全检测效果。",
+    "content_md": "## 学习内容\n\n预训练模型 (BERT/RoBERTa/SecBERT)\n\n## 实践任务\n\n用SecBERT做安全日志的语义编码与异常检测",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "BERT",
+      "hint": "使用BERT模型"
+    },
+    "exp_reward": 90,
+    "coin_reward": 40,
+    "skill_point_reward": 0,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "ai"
+  },
+  {
+    "id": 84,
+    "week": 12,
+    "day": 7,
+    "title": "阶段总结：GNN+Transformer前沿",
+    "story": "第四阶段完成！调研前沿应用。",
+    "content_md": "## 学习内容\n\n第四阶段（第9-12周）知识点整合\n\n## 实践任务\n\nGNN+Transformer在安全领域的前沿应用调研报告",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "调研",
+      "hint": "输出调研报告"
+    },
+    "exp_reward": 100,
+    "coin_reward": 45,
+    "skill_point_reward": 1,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "ai"
+  },
+  {
+    "id": 85,
+    "week": 13,
+    "day": 1,
+    "title": "对抗样本理论基础",
+    "story": "进入对抗攻防阶段！理解对抗样本。",
+    "content_md": "## 学习内容\n\n对抗样本理论基础（对抗扰动/Lp范数/威胁模型）\n\n## 实践任务\n\n理解白盒/灰盒/黑盒、目标/无目标攻击的区别",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "对抗",
+      "hint": "理解对抗攻击概念"
+    },
+    "exp_reward": 70,
+    "coin_reward": 30,
+    "skill_point_reward": 0,
+    "difficulty": 2,
+    "estimated_minutes": 60,
+    "category": "offense"
+  },
+  {
+    "id": 86,
+    "week": 13,
+    "day": 2,
+    "title": "FGSM快速梯度符号法",
+    "story": "FGSM是最基础的对抗攻击。",
+    "content_md": "## 学习内容\n\nFGSM（快速梯度符号法）原理与实现\n\n## 实践任务\n\n对图像分类器实现FGSM，可视化扰动和人眼不可察觉性",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "FGSM",
+      "hint": "实现FGSM攻击"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "offense"
+  },
+  {
+    "id": 87,
+    "week": 13,
+    "day": 3,
+    "title": "迭代攻击BIM/PGD/MIM",
+    "story": "迭代攻击比FGSM更强。",
+    "content_md": "## 学习内容\n\n迭代攻击（BIM/PGD/MIM）\n\n## 实践任务\n\n对比FGSM(单步)和PGD(多步迭代)的攻击成功率",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "PGD",
+      "hint": "实现PGD攻击"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "offense"
+  },
+  {
+    "id": 88,
+    "week": 13,
+    "day": 4,
+    "title": "优化攻击C&W/DeepFool",
+    "story": "优化攻击追求最小扰动。",
+    "content_md": "## 学习内容\n\n优化攻击（C&W/DeepFool）\n\n## 实践任务\n\n实现C&W攻击，理解最小扰动约束优化",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "C&W",
+      "hint": "实现C&W攻击"
+    },
+    "exp_reward": 90,
+    "coin_reward": 40,
+    "skill_point_reward": 0,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "offense"
+  },
+  {
+    "id": 89,
+    "week": 13,
+    "day": 5,
+    "title": "对IDS模型的对抗攻击",
+    "story": "攻击IDS模型使其误判。",
+    "content_md": "## 学习内容\n\n对IDS模型的FGSM/PGD攻击\n\n## 实践任务\n\n在网络流量特征上添加对抗扰动，使IDS误判",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "IDS",
+      "hint": "攻击IDS模型"
+    },
+    "exp_reward": 90,
+    "coin_reward": 40,
+    "skill_point_reward": 0,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "offense"
+  },
+  {
+    "id": 90,
+    "week": 13,
+    "day": 6,
+    "title": "对恶意软件检测的对抗攻击",
+    "story": "攻击恶意软件检测器。",
+    "content_md": "## 学习内容\n\n对恶意软件检测的对抗攻击\n\n## 实践任务\n\n在PE特征向量上实施PGD，绕过恶意软件分类器",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "恶意软件",
+      "hint": "攻击恶意软件检测"
+    },
+    "exp_reward": 90,
+    "coin_reward": 40,
+    "skill_point_reward": 0,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "offense"
+  },
+  {
+    "id": 91,
+    "week": 13,
+    "day": 7,
+    "title": "周总结：攻击方法对比",
+    "story": "第十三周收官！横向对比攻击方法。",
+    "content_md": "## 学习内容\n\n第十三周知识点整合\n\n## 实践任务\n\n攻击方法横向对比：FGSM/PGD/C&W在IDS和MalDet上的效果",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "对比",
+      "hint": "输出攻击对比报告"
+    },
+    "exp_reward": 100,
+    "coin_reward": 45,
+    "skill_point_reward": 1,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "offense"
+  },
+  {
+    "id": 92,
+    "week": 14,
+    "day": 1,
+    "title": "迁移攻击",
+    "story": "黑盒攻击的第一步是迁移。",
+    "content_md": "## 学习内容\n\n迁移攻击（Transfer Attack）\n\n## 实践任务\n\n训练替代模型→生成对抗样本→迁移到目标黑盒模型",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "迁移",
+      "hint": "实现迁移攻击"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "offense"
+  },
+  {
+    "id": 93,
+    "week": 14,
+    "day": 2,
+    "title": "查询攻击ZOO/HopSkipJump",
+    "story": "通过API查询构造对抗样本。",
+    "content_md": "## 学习内容\n\n查询攻击（ZOO/HopSkipJump/Square Attack）\n\n## 实践任务\n\n只通过API查询输入输出构造对抗样本，测试查询效率",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "查询",
+      "hint": "实现查询攻击"
+    },
+    "exp_reward": 90,
+    "coin_reward": 40,
+    "skill_point_reward": 0,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "offense"
+  },
+  {
+    "id": 94,
+    "week": 14,
+    "day": 3,
+    "title": "得分攻击NES/SPSA",
+    "story": "利用置信度分数估计梯度。",
+    "content_md": "## 学习内容\n\n得分攻击（NES/SPSA）\n\n## 实践任务\n\n利用置信度分数的梯度估计攻击，对比查询次数",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "得分",
+      "hint": "实现得分攻击"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "offense"
+  },
+  {
+    "id": 95,
+    "week": 14,
+    "day": 4,
+    "title": "决策攻击Boundary Attack",
+    "story": "仅基于硬标签攻击。",
+    "content_md": "## 学习内容\n\n决策攻击（Boundary Attack）\n\n## 实践任务\n\n仅基于硬标签(0/1)的对抗攻击，观察攻击轨迹",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "Boundary",
+      "hint": "实现Boundary攻击"
+    },
+    "exp_reward": 90,
+    "coin_reward": 40,
+    "skill_point_reward": 0,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "offense"
+  },
+  {
+    "id": 96,
+    "week": 14,
+    "day": 5,
+    "title": "物理世界对抗攻击",
+    "story": "物理对抗样本需要鲁棒性。",
+    "content_md": "## 学习内容\n\n物理世界对抗攻击（贴纸/眼镜/反光）\n\n## 实践任务\n\n理解物理对抗样本的鲁棒性要求和变换增强(EOT)",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "物理",
+      "hint": "理解物理攻击"
+    },
+    "exp_reward": 70,
+    "coin_reward": 30,
+    "skill_point_reward": 0,
+    "difficulty": 2,
+    "estimated_minutes": 60,
+    "category": "offense"
+  },
+  {
+    "id": 97,
+    "week": 14,
+    "day": 6,
+    "title": "NLP对抗攻击",
+    "story": "文本也有对抗攻击。",
+    "content_md": "## 学习内容\n\n针对NLP模型的对抗攻击（同义词替换/字符扰动）\n\n## 实践任务\n\n对安全日志分类器实施文本对抗攻击",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "NLP",
+      "hint": "实施NLP对抗攻击"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "offense"
+  },
+  {
+    "id": 98,
+    "week": 14,
+    "day": 7,
+    "title": "周总结：黑盒攻击金字塔",
+    "story": "第十四周收官！分析攻击能力递减。",
+    "content_md": "## 学习内容\n\n第十四周知识点整合\n\n## 实践任务\n\n黑盒攻击金字塔：从梯度访问→分数→标签→物理世界的攻击能力递减分析",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "金字塔",
+      "hint": "输出攻击能力分析"
+    },
+    "exp_reward": 100,
+    "coin_reward": 45,
+    "skill_point_reward": 1,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "offense"
+  },
+  {
+    "id": 99,
+    "week": 15,
+    "day": 1,
+    "title": "对抗训练原理",
+    "story": "进入防御阶段！对抗训练是最强防御。",
+    "content_md": "## 学习内容\n\n对抗训练（Adversarial Training）原理\n\n## 实践任务\n\n训练中注入PGD对抗样本，对比训练前后的鲁棒性变化",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "对抗训练",
+      "hint": "实施对抗训练"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "defense"
+  },
+  {
+    "id": 100,
+    "week": 15,
+    "day": 2,
+    "title": "对抗训练实战：加固IDS",
+    "story": "用对抗训练加固IDS模型。",
+    "content_md": "## 学习内容\n\n对抗训练实战：加固IDS\n\n## 实践任务\n\n对IDS模型做对抗训练，重新评估FGSM/PGD攻击效果",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "加固",
+      "hint": "加固IDS模型"
+    },
+    "exp_reward": 90,
+    "coin_reward": 40,
+    "skill_point_reward": 0,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "defense"
+  },
+  {
+    "id": 101,
+    "week": 15,
+    "day": 3,
+    "title": "输入变换防御",
+    "story": "输入变换可以消除扰动。",
+    "content_md": "## 学习内容\n\n输入变换防御（JPEG压缩/随机缩放/特征压缩）\n\n## 实践任务\n\n5种输入变换对对抗扰动的影响对比",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "变换",
+      "hint": "测试输入变换防御"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "defense"
+  },
+  {
+    "id": 102,
+    "week": 15,
+    "day": 4,
+    "title": "梯度掩蔽与防御蒸馏",
+    "story": "梯度掩蔽可以隐藏模型弱点。",
+    "content_md": "## 学习内容\n\n梯度掩蔽与防御蒸馏\n\n## 实践任务\n\n实现知识蒸馏防御，分析梯度模糊的安全性和可绕过性",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "蒸馏",
+      "hint": "实现防御蒸馏"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "defense"
+  },
+  {
+    "id": 103,
+    "week": 15,
+    "day": 5,
+    "title": "对抗样本检测",
+    "story": "检测对抗样本是另一种防御。",
+    "content_md": "## 学习内容\n\n对抗样本检测（特征一致性/MagNet/LID）\n\n## 实践任务\n\n训练二分类器判断输入是否为对抗样本",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "检测",
+      "hint": "检测对抗样本"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "defense"
+  },
+  {
+    "id": 104,
+    "week": 15,
+    "day": 6,
+    "title": "鲁棒性评估框架",
+    "story": "标准评估模型鲁棒性。",
+    "content_md": "## 学习内容\n\n鲁棒性评估框架（RobustBench/AutoAttack）\n\n## 实践任务\n\n用AutoAttack标准攻击集全面评估IDS模型鲁棒性",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "AutoAttack",
+      "hint": "使用AutoAttack评估"
+    },
+    "exp_reward": 90,
+    "coin_reward": 40,
+    "skill_point_reward": 0,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "defense"
+  },
+  {
+    "id": 105,
+    "week": 15,
+    "day": 7,
+    "title": "阶段总结：攻防对抗矩阵",
+    "story": "第五阶段完成！输出攻防交叉评估。",
+    "content_md": "## 学习内容\n\n第五阶段（第13-15周）知识点整合\n\n## 实践任务\n\n攻防对抗完整报告：攻击方法×防御策略的交叉评估矩阵",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "矩阵",
+      "hint": "输出攻防评估矩阵"
+    },
+    "exp_reward": 100,
+    "coin_reward": 45,
+    "skill_point_reward": 1,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "defense"
+  },
+  {
+    "id": 106,
+    "week": 16,
+    "day": 1,
+    "title": "LLM原理概述",
+    "story": "进入大模型安全阶段！理解LLM基础。",
+    "content_md": "## 学习内容\n\nLLM原理概述（Transformer/预训练/RLHF/涌现能力）\n\n## 实践任务\n\n梳理GPT/Claude/Llama/Qwen的架构差异和安全设计",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "LLM",
+      "hint": "理解LLM架构"
+    },
+    "exp_reward": 70,
+    "coin_reward": 30,
+    "skill_point_reward": 0,
+    "difficulty": 2,
+    "estimated_minutes": 60,
+    "category": "ai"
+  },
+  {
+    "id": 107,
+    "week": 16,
+    "day": 2,
+    "title": "OWASP Top 10 for LLM",
+    "story": "了解LLM十大安全风险。",
+    "content_md": "## 学习内容\n\nOWASP Top 10 for LLM Application 深度解读\n\n## 实践任务\n\nLLM01-LLM10逐条分析：成因/案例/检测/修复",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "OWASP",
+      "hint": "学习OWASP LLM Top 10"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "ai"
+  },
+  {
+    "id": 108,
+    "week": 16,
+    "day": 3,
+    "title": "Prompt注入-直接注入",
+    "story": "Prompt注入是LLM核心风险。",
+    "content_md": "## 学习内容\n\nPrompt注入-直接注入（指令覆盖/角色扮演/目标劫持）\n\n## 实践任务\n\n在本地LLM上测试30+种直接注入payload的绕过成功率",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "注入",
+      "hint": "测试Prompt注入"
+    },
+    "exp_reward": 90,
+    "coin_reward": 40,
+    "skill_point_reward": 0,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "ai"
+  },
+  {
+    "id": 109,
+    "week": 16,
+    "day": 4,
+    "title": "Prompt注入-间接注入",
+    "story": "间接注入更隐蔽。",
+    "content_md": "## 学习内容\n\nPrompt注入-间接注入（网页内容/邮件/文档诱导）\n\n## 实践任务\n\n构造含恶意指令的网页，测试RAG系统的间接注入",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "间接",
+      "hint": "测试间接注入"
+    },
+    "exp_reward": 90,
+    "coin_reward": 40,
+    "skill_point_reward": 0,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "ai"
+  },
+  {
+    "id": 110,
+    "week": 16,
+    "day": 5,
+    "title": "Prompt注入-高级技术",
+    "story": "高级技术绕过简单过滤。",
+    "content_md": "## 学习内容\n\nPrompt注入-高级技术（编码绕过/多语言/多模态注入）\n\n## 实践任务\n\n用Base64/Unicode/多语言混合编码绕过输入过滤",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "编码",
+      "hint": "使用编码绕过"
+    },
+    "exp_reward": 90,
+    "coin_reward": 40,
+    "skill_point_reward": 0,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "ai"
+  },
+  {
+    "id": 111,
+    "week": 16,
+    "day": 6,
+    "title": "Prompt注入防御体系",
+    "story": "构建多层防御体系。",
+    "content_md": "## 学习内容\n\nPrompt注入防御体系（输入清洗/意图分析/沙箱/输出审查）\n\n## 实践任务\n\n搭建Layered Defense：过滤→分类→沙箱→审查四层防护",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "防御",
+      "hint": "构建防御体系"
+    },
+    "exp_reward": 100,
+    "coin_reward": 45,
+    "skill_point_reward": 1,
+    "difficulty": 5,
+    "estimated_minutes": 120,
+    "category": "ai"
+  },
+  {
+    "id": 112,
+    "week": 16,
+    "day": 7,
+    "title": "周总结：Prompt注入攻击矩阵",
+    "story": "第十六周收官！评估攻击与防御效果。",
+    "content_md": "## 学习内容\n\n第十六周知识点整合\n\n## 实践任务\n\nPrompt注入攻击矩阵：技术×防御措施的对抗效果评估",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "矩阵",
+      "hint": "输出攻击矩阵"
+    },
+    "exp_reward": 100,
+    "coin_reward": 45,
+    "skill_point_reward": 1,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "ai"
+  },
+  {
+    "id": 113,
+    "week": 17,
+    "day": 1,
+    "title": "RAG安全",
+    "story": "RAG系统有独特安全风险。",
+    "content_md": "## 学习内容\n\nRAG安全（知识库投毒/检索劫持）\n\n## 实践任务\n\n模拟知识库投毒攻击，使RAG检索到恶意文档",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "RAG",
+      "hint": "测试RAG安全"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "ai"
+  },
+  {
+    "id": 114,
+    "week": 17,
+    "day": 2,
+    "title": "LLM Agent安全",
+    "story": "Agent有工具调用风险。",
+    "content_md": "## 学习内容\n\nLLM Agent安全（工具调用劫持/越权操作/沙箱逃逸）\n\n## 实践任务\n\n分析ReAct/FunctionCall链路中的安全风险点",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "Agent",
+      "hint": "分析Agent安全"
+    },
+    "exp_reward": 90,
+    "coin_reward": 40,
+    "skill_point_reward": 0,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "ai"
+  },
+  {
+    "id": 115,
+    "week": 17,
+    "day": 3,
+    "title": "LLM数据安全",
+    "story": "训练数据可能被提取。",
+    "content_md": "## 学习内容\n\nLLM数据安全（训练数据提取/成员推理攻击）\n\n## 实践任务\n\n实现简单的成员推理攻击，判断数据是否在训练集中",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "成员推理",
+      "hint": "实施成员推理攻击"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "ai"
+  },
+  {
+    "id": 116,
+    "week": 17,
+    "day": 4,
+    "title": "LLM供应链安全",
+    "story": "模型和插件可能被投毒。",
+    "content_md": "## 学习内容\n\nLLM供应链安全（模型投毒/后门攻击/恶意插件）\n\n## 实践任务\n\n分析HuggingFace模型仓库的安全风险",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "供应链",
+      "hint": "分析供应链安全"
+    },
+    "exp_reward": 70,
+    "coin_reward": 30,
+    "skill_point_reward": 0,
+    "difficulty": 2,
+    "estimated_minutes": 60,
+    "category": "ai"
+  },
+  {
+    "id": 117,
+    "week": 17,
+    "day": 5,
+    "title": "LLM内容安全",
+    "story": "LLM可能生成有害内容。",
+    "content_md": "## 学习内容\n\nLLM内容安全（有害内容/幻觉/越狱）\n\n## 实践任务\n\n测试多种越狱技术（DAN/角色扮演/Token Smuggling）",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "越狱",
+      "hint": "测试越狱技术"
+    },
+    "exp_reward": 90,
+    "coin_reward": 40,
+    "skill_point_reward": 0,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "ai"
+  },
+  {
+    "id": 118,
+    "week": 17,
+    "day": 6,
+    "title": "LLM安全评估框架",
+    "story": "自动化评估LLM安全。",
+    "content_md": "## 学习内容\n\nLLM安全评估框架（Garak/Giskard/LLM Guard）\n\n## 实践任务\n\n用Garak对本地LLM做自动化安全扫描",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "Garak",
+      "hint": "使用Garak评估"
+    },
+    "exp_reward": 90,
+    "coin_reward": 40,
+    "skill_point_reward": 0,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "ai"
+  },
+  {
+    "id": 119,
+    "week": 17,
+    "day": 7,
+    "title": "周总结：LLM安全全景图",
+    "story": "第十七周收官！绘制攻击面分析。",
+    "content_md": "## 学习内容\n\n第十七周知识点整合\n\n## 实践任务\n\nLLM安全全景图：从Prompt到Agent的6层攻击面分析",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "全景图",
+      "hint": "输出安全全景图"
+    },
+    "exp_reward": 100,
+    "coin_reward": 45,
+    "skill_point_reward": 1,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "ai"
+  },
+  {
+    "id": 120,
+    "week": 18,
+    "day": 1,
+    "title": "LLM辅助代码审计",
+    "story": "LLM可以辅助发现漏洞。",
+    "content_md": "## 学习内容\n\nLLM辅助代码审计（漏洞发现/补丁生成）\n\n## 实践任务\n\n用LLM分析10段含漏洞代码，评估发现率和误报率",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "代码审计",
+      "hint": "用LLM审计代码"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "ai"
+  },
+  {
+    "id": 121,
+    "week": 18,
+    "day": 2,
+    "title": "LLM辅助威胁情报分析",
+    "story": "LLM可以处理威胁情报。",
+    "content_md": "## 学习内容\n\nLLM辅助威胁情报分析（IOC提取/ATT&CK映射/报告生成）\n\n## 实践任务\n\n用LLM从威胁报告中自动提取IOC和TTP",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "威胁情报",
+      "hint": "用LLM分析威胁情报"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "ai"
+  },
+  {
+    "id": 122,
+    "week": 18,
+    "day": 3,
+    "title": "构建安全Copilot",
+    "story": "构建告警解读助手。",
+    "content_md": "## 学习内容\n\n构建安全Copilot：IDS告警解读\n\n## 实践任务\n\n用LangChain搭建告警解读助手，输入告警→自然语言解释",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "LangChain",
+      "hint": "使用LangChain"
+    },
+    "exp_reward": 90,
+    "coin_reward": 40,
+    "skill_point_reward": 0,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "ai"
+  },
+  {
+    "id": 123,
+    "week": 18,
+    "day": 4,
+    "title": "Deepfake检测",
+    "story": "检测AI生成的虚假内容。",
+    "content_md": "## 学习内容\n\nDeepfake检测（视觉/音频/文本深度伪造）\n\n## 实践任务\n\n用预训练模型检测AI生成的钓鱼邮件和虚假安全公告",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "Deepfake",
+      "hint": "检测Deepfake"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "ai"
+  },
+  {
+    "id": 124,
+    "week": 18,
+    "day": 5,
+    "title": "AI生成钓鱼检测",
+    "story": "区分人工和AI生成的钓鱼内容。",
+    "content_md": "## 学习内容\n\nAI生成钓鱼检测（风格分析/语义一致性）\n\n## 实践任务\n\n训练分类器区分人工和AI生成的钓鱼邮件",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "钓鱼",
+      "hint": "检测AI钓鱼"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "ai"
+  },
+  {
+    "id": 125,
+    "week": 18,
+    "day": 6,
+    "title": "对抗性AI生成内容",
+    "story": "了解恶意LLM的能力。",
+    "content_md": "## 学习内容\n\n对抗性AI生成内容（WormGPT/FraudGPT/暗网LLM）\n\n## 实践任务\n\n研究恶意LLM的能力边界和安全威胁",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "恶意",
+      "hint": "研究恶意LLM"
+    },
+    "exp_reward": 70,
+    "coin_reward": 30,
+    "skill_point_reward": 0,
+    "difficulty": 2,
+    "estimated_minutes": 60,
+    "category": "ai"
+  },
+  {
+    "id": 126,
+    "week": 18,
+    "day": 7,
+    "title": "阶段总结：LLM安全双视角",
+    "story": "第六阶段完成！双视角分析LLM安全。",
+    "content_md": "## 学习内容\n\n第六阶段（第16-18周）知识点整合\n\n## 实践任务\n\nLLM安全双视角报告：LLM的安全问题 + LLM用于安全的能力",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "双视角",
+      "hint": "输出双视角报告"
+    },
+    "exp_reward": 100,
+    "coin_reward": 45,
+    "skill_point_reward": 1,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "ai"
+  },
+  {
+    "id": 127,
+    "week": 19,
+    "day": 1,
+    "title": "MLOps全景",
+    "story": "进入工程阶段！了解MLOps架构。",
+    "content_md": "## 学习内容\n\nMLOps全景（数据流水线/特征存储/模型注册/监控）\n\n## 实践任务\n\n设计安全ML系统的MLOps架构图",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "MLOps",
+      "hint": "设计MLOps架构"
+    },
+    "exp_reward": 70,
+    "coin_reward": 30,
+    "skill_point_reward": 0,
+    "difficulty": 2,
+    "estimated_minutes": 60,
+    "category": "综合"
+  },
+  {
+    "id": 128,
+    "week": 19,
+    "day": 2,
+    "title": "实验追踪MLflow/W&B",
+    "story": "追踪实验参数和指标。",
+    "content_md": "## 学习内容\n\n实验追踪（MLflow/Weights & Biases）\n\n## 实践任务\n\n用MLflow记录IDS模型的所有实验参数和评估指标",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "MLflow",
+      "hint": "使用MLflow追踪"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "综合"
+  },
+  {
+    "id": 129,
+    "week": 19,
+    "day": 3,
+    "title": "特征存储Feast",
+    "story": "管理特征的在线/离线一致性。",
+    "content_md": "## 学习内容\n\n特征存储（Feast/Tecton）\n\n## 实践任务\n\n搭建Feast特征存储，管理安全特征的在线/离线一致性",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "Feast",
+      "hint": "使用Feast特征存储"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "综合"
+  },
+  {
+    "id": 130,
+    "week": 19,
+    "day": 4,
+    "title": "模型注册与版本管理",
+    "story": "管理模型版本和阶段。",
+    "content_md": "## 学习内容\n\n模型注册与版本管理\n\n## 实践任务\n\n用MLflow Model Registry管理IDS模型的版本和阶段",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "Registry",
+      "hint": "使用Model Registry"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "综合"
+  },
+  {
+    "id": 131,
+    "week": 19,
+    "day": 5,
+    "title": "FastAPI部署ML模型",
+    "story": "将模型封装为REST API。",
+    "content_md": "## 学习内容\n\nFastAPI部署ML模型到生产\n\n## 实践任务\n\n将IDS模型封装为REST API，包含健康检查/监控/metrics",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "FastAPI",
+      "hint": "使用FastAPI部署"
+    },
+    "exp_reward": 90,
+    "coin_reward": 40,
+    "skill_point_reward": 0,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "综合"
+  },
+  {
+    "id": 132,
+    "week": 19,
+    "day": 6,
+    "title": "Docker + K8s模型服务化",
+    "story": "容器化部署模型服务。",
+    "content_md": "## 学习内容\n\nDocker + K8s 模型服务化\n\n## 实践任务\n\n将FastAPI服务Docker化+K8s部署，配置自动扩缩容",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "Docker",
+      "hint": "使用Docker部署"
+    },
+    "exp_reward": 100,
+    "coin_reward": 45,
+    "skill_point_reward": 1,
+    "difficulty": 5,
+    "estimated_minutes": 120,
+    "category": "综合"
+  },
+  {
+    "id": 133,
+    "week": 19,
+    "day": 7,
+    "title": "周总结：端到端ML系统",
+    "story": "第十九周收官！构建完整ML系统。",
+    "content_md": "## 学习内容\n\n第十九周知识点整合\n\n## 实践任务\n\n端到端ML安全系统：训练Pipeline → 模型注册 → 服务部署",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "端到端",
+      "hint": "构建端到端系统"
+    },
+    "exp_reward": 100,
+    "coin_reward": 45,
+    "skill_point_reward": 1,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "综合"
+  },
+  {
+    "id": 134,
+    "week": 20,
+    "day": 1,
+    "title": "ML pipeline安全",
+    "story": "ML系统本身也有安全风险。",
+    "content_md": "## 学习内容\n\nML pipeline安全（数据投毒/模型窃取/后门攻击）\n\n## 实践任务\n\n实现数据投毒攻击：注入中毒样本使模型后门触发",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "投毒",
+      "hint": "实施数据投毒"
+    },
+    "exp_reward": 90,
+    "coin_reward": 40,
+    "skill_point_reward": 0,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "defense"
+  },
+  {
+    "id": 135,
+    "week": 20,
+    "day": 2,
+    "title": "模型水印与版权保护",
+    "story": "保护自己训练的模型。",
+    "content_md": "## 学习内容\n\n模型水印与版权保护\n\n## 实践任务\n\n用模型水印技术保护自己训练的恶意软件检测模型",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "水印",
+      "hint": "添加模型水印"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "defense"
+  },
+  {
+    "id": 136,
+    "week": 20,
+    "day": 3,
+    "title": "差分隐私基础",
+    "story": "差分隐私保护训练数据。",
+    "content_md": "## 学习内容\n\n差分隐私基础（ε-差分隐私/拉普拉斯机制/高斯机制）\n\n## 实践任务\n\n用Opacus为训练过程添加差分隐私保护",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "差分隐私",
+      "hint": "使用差分隐私"
+    },
+    "exp_reward": 90,
+    "coin_reward": 40,
+    "skill_point_reward": 0,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "defense"
+  },
+  {
+    "id": 137,
+    "week": 20,
+    "day": 4,
+    "title": "联邦学习原理",
+    "story": "联邦学习保护数据隐私。",
+    "content_md": "## 学习内容\n\n联邦学习原理（FedAvg/安全聚合/Non-IID挑战）\n\n## 实践任务\n\n用PySyft模拟3个组织协同训练IDS模型，数据不出本地",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "联邦",
+      "hint": "实现联邦学习"
+    },
+    "exp_reward": 90,
+    "coin_reward": 40,
+    "skill_point_reward": 0,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "defense"
+  },
+  {
+    "id": 138,
+    "week": 20,
+    "day": 5,
+    "title": "联邦学习安全",
+    "story": "联邦学习也有安全风险。",
+    "content_md": "## 学习内容\n\n联邦学习安全（梯度泄露/投毒攻击/拜占庭容错）\n\n## 实践任务\n\n模拟梯度反演攻击从梯度中恢复训练数据",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "梯度反演",
+      "hint": "实施梯度反演攻击"
+    },
+    "exp_reward": 90,
+    "coin_reward": 40,
+    "skill_point_reward": 0,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "offense"
+  },
+  {
+    "id": 139,
+    "week": 20,
+    "day": 6,
+    "title": "模型监控与漂移检测",
+    "story": "监控生产模型性能。",
+    "content_md": "## 学习内容\n\n模型监控与漂移检测（数据漂移/概念漂移/预测漂移）\n\n## 实践任务\n\n用Evidently AI监控生产模型中攻击流量分布的变化",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "Evidently",
+      "hint": "使用Evidently监控"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "defense"
+  },
+  {
+    "id": 140,
+    "week": 20,
+    "day": 7,
+    "title": "周总结：ML全生命周期安全",
+    "story": "第二十周收官！构建完整安全方案。",
+    "content_md": "## 学习内容\n\n第二十周知识点整合\n\n## 实践任务\n\nML安全防护方案：从训练→部署→监控的全生命周期安全",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "全生命周期",
+      "hint": "设计全生命周期安全"
+    },
+    "exp_reward": 100,
+    "coin_reward": 45,
+    "skill_point_reward": 1,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "defense"
+  },
+  {
+    "id": 141,
+    "week": 21,
+    "day": 1,
+    "title": "AI驱动SIEM系统设计",
+    "story": "设计AI驱动的安全系统。",
+    "content_md": "## 学习内容\n\nAI驱动SIEM系统设计\n\n## 实践任务\n\n设计架构：日志采集→特征提取→AI分析→告警→响应",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "SIEM",
+      "hint": "设计SIEM架构"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "综合"
+  },
+  {
+    "id": 142,
+    "week": 21,
+    "day": 2,
+    "title": "AI驱动SOAR",
+    "story": "AI辅助安全响应自动化。",
+    "content_md": "## 学习内容\n\nAI驱动SOAR（安全编排自动化与响应）\n\n## 实践任务\n\n用AI模型判断告警严重度，自动触发响应剧本",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "SOAR",
+      "hint": "设计SOAR流程"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "综合"
+  },
+  {
+    "id": 143,
+    "week": 21,
+    "day": 3,
+    "title": "AI红队工具链",
+    "story": "AI辅助渗透测试。",
+    "content_md": "## 学习内容\n\nAI红队工具链（自动化渗透/漏洞发现优先级）\n\n## 实践任务\n\n用ML对漏洞扫描结果排序，AI辅助渗透路径规划",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "红队",
+      "hint": "构建红队工具"
+    },
+    "exp_reward": 90,
+    "coin_reward": 40,
+    "skill_point_reward": 0,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "offense"
+  },
+  {
+    "id": 144,
+    "week": 21,
+    "day": 4,
+    "title": "AI蓝队工具链",
+    "story": "分析商业安全产品中的AI。",
+    "content_md": "## 学习内容\n\nAI蓝队工具链（UEBA/NDR/EDR中的AI）\n\n## 实践任务\n\n分析Splunk/CrowdStrike/Darktrace中AI的应用模式",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "蓝队",
+      "hint": "分析蓝队工具"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "defense"
+  },
+  {
+    "id": 145,
+    "week": 21,
+    "day": 5,
+    "title": "搭建AI安全实验靶场",
+    "story": "搭建完整实验环境。",
+    "content_md": "## 学习内容\n\n搭建AI安全实验靶场（Kali+ML环境+Docker）\n\n## 实践任务\n\n环境搭建：JupyterLab+GPU+Kali+IDS+靶机",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "靶场",
+      "hint": "搭建实验靶场"
+    },
+    "exp_reward": 100,
+    "coin_reward": 45,
+    "skill_point_reward": 1,
+    "difficulty": 5,
+    "estimated_minutes": 120,
+    "category": "综合"
+  },
+  {
+    "id": 146,
+    "week": 21,
+    "day": 6,
+    "title": "威胁狩猎中的AI应用",
+    "story": "用AI发现隐藏攻击。",
+    "content_md": "## 学习内容\n\n威胁狩猎中的AI应用（行为聚类/异常检测/知识图谱）\n\n## 实践任务\n\n构建攻击行为知识图谱，用GNN发现新型攻击模式",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "威胁狩猎",
+      "hint": "应用AI威胁狩猎"
+    },
+    "exp_reward": 90,
+    "coin_reward": 40,
+    "skill_point_reward": 0,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "综合"
+  },
+  {
+    "id": 147,
+    "week": 21,
+    "day": 7,
+    "title": "阶段总结：AI安全系统设计",
+    "story": "第七阶段完成！验收系统设计。",
+    "content_md": "## 学习内容\n\n第七阶段（第19-21周）知识点整合\n\n## 实践任务\n\nAI安全系统设计方案 + 个人实验靶场验收",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "验收",
+      "hint": "完成靶场验收"
+    },
+    "exp_reward": 100,
+    "coin_reward": 45,
+    "skill_point_reward": 1,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "综合"
+  },
+  {
+    "id": 148,
+    "week": 22,
+    "day": 1,
+    "title": "实战场景一：AI检测DDoS",
+    "story": "进入实战阶段！全链路DDoS检测。",
+    "content_md": "## 学习内容\n\n实战场景一：AI检测DDoS攻击（全链路）\n\n## 实践任务\n\n模拟DDoS→抓包→ML检测→自动封禁IP→告警",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "DDoS",
+      "hint": "完成DDoS检测实战"
+    },
+    "exp_reward": 100,
+    "coin_reward": 45,
+    "skill_point_reward": 1,
+    "difficulty": 5,
+    "estimated_minutes": 120,
+    "category": "综合"
+  },
+  {
+    "id": 149,
+    "week": 22,
+    "day": 2,
+    "title": "实战场景二：AI检测Web攻击",
+    "story": "检测SQL注入和XSS。",
+    "content_md": "## 学习内容\n\n实战场景二：AI检测Web攻击（SQL注入/XSS）\n\n## 实践任务\n\n实时HTTP流量→特征提取→ML分类→WAF联动",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "WAF",
+      "hint": "完成Web攻击检测"
+    },
+    "exp_reward": 100,
+    "coin_reward": 45,
+    "skill_point_reward": 1,
+    "difficulty": 5,
+    "estimated_minutes": 120,
+    "category": "综合"
+  },
+  {
+    "id": 150,
+    "week": 22,
+    "day": 3,
+    "title": "实战场景三：恶意软件检测服务",
+    "story": "构建恶意软件检测API。",
+    "content_md": "## 学习内容\n\n实战场景三：恶意软件AI检测服务\n\n## 实践任务\n\nPE文件上传→特征提取→模型预测→API返回评分",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "恶意软件",
+      "hint": "完成恶意软件检测服务"
+    },
+    "exp_reward": 100,
+    "coin_reward": 45,
+    "skill_point_reward": 1,
+    "difficulty": 5,
+    "estimated_minutes": 120,
+    "category": "综合"
+  },
+  {
+    "id": 151,
+    "week": 22,
+    "day": 4,
+    "title": "实战场景四：AI辅助日志分析",
+    "story": "用AI分析海量日志。",
+    "content_md": "## 学习内容\n\n实战场景四：AI辅助日志分析&威胁狩猎\n\n## 实践任务\n\n海量日志→NLP/GPT分析→发现隐藏攻击链",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "日志分析",
+      "hint": "完成日志分析实战"
+    },
+    "exp_reward": 100,
+    "coin_reward": 45,
+    "skill_point_reward": 1,
+    "difficulty": 5,
+    "estimated_minutes": 120,
+    "category": "综合"
+  },
+  {
+    "id": 152,
+    "week": 22,
+    "day": 5,
+    "title": "实战场景五：对抗攻防红蓝对抗",
+    "story": "红蓝对抗实战。",
+    "content_md": "## 学习内容\n\n实战场景五：对抗攻防红蓝对抗\n\n## 实践任务\n\n红队：攻击ML模型 / 蓝队：检测对抗样本",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "红蓝对抗",
+      "hint": "完成红蓝对抗实战"
+    },
+    "exp_reward": 100,
+    "coin_reward": 45,
+    "skill_point_reward": 1,
+    "difficulty": 5,
+    "estimated_minutes": 120,
+    "category": "综合"
+  },
+  {
+    "id": 153,
+    "week": 22,
+    "day": 6,
+    "title": "实战场景六：LLM安全评估",
+    "story": "对LLM做全面安全测试。",
+    "content_md": "## 学习内容\n\n实战场景六：LLM安全评估\n\n## 实践任务\n\n对目标LLM做全量安全测试→输出评估报告",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "评估",
+      "hint": "完成LLM安全评估"
+    },
+    "exp_reward": 100,
+    "coin_reward": 45,
+    "skill_point_reward": 1,
+    "difficulty": 5,
+    "estimated_minutes": 120,
+    "category": "ai"
+  },
+  {
+    "id": 154,
+    "week": 22,
+    "day": 7,
+    "title": "周总结：实战场景复盘",
+    "story": "第二十二周收官！复盘所有实战场景。",
+    "content_md": "## 学习内容\n\n第二十二周知识点整合\n\n## 实践任务\n\n6大实战场景逐一复盘，整理技能树和踩坑记录",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "复盘",
+      "hint": "完成实战复盘"
+    },
+    "exp_reward": 100,
+    "coin_reward": 45,
+    "skill_point_reward": 1,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "综合"
+  },
+  {
+    "id": 155,
+    "week": 23,
+    "day": 1,
+    "title": "选题与需求分析",
+    "story": "开始最终项目！选择方向。",
+    "content_md": "## 学习内容\n\n最终项目选题与需求分析\n\n## 实践任务\n\n从3个方向中选题，撰写需求文档和技术方案",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "选题",
+      "hint": "完成项目选题"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "综合"
+  },
+  {
+    "id": 156,
+    "week": 23,
+    "day": 2,
+    "title": "数据准备与基线模型",
+    "story": "准备数据并搭建基线。",
+    "content_md": "## 学习内容\n\n数据准备与基线模型\n\n## 实践任务\n\n数据集采集/清洗/标注，搭建基线模型",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "基线",
+      "hint": "搭建基线模型"
+    },
+    "exp_reward": 90,
+    "coin_reward": 40,
+    "skill_point_reward": 0,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "综合"
+  },
+  {
+    "id": 157,
+    "week": 23,
+    "day": 3,
+    "title": "模型选型与训练",
+    "story": "尝试多种模型架构。",
+    "content_md": "## 学习内容\n\n模型选型与训练\n\n## 实践任务\n\n尝试3种以上模型架构，对比选最优",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "模型",
+      "hint": "完成模型选型"
+    },
+    "exp_reward": 100,
+    "coin_reward": 45,
+    "skill_point_reward": 1,
+    "difficulty": 5,
+    "estimated_minutes": 120,
+    "category": "综合"
+  },
+  {
+    "id": 158,
+    "week": 23,
+    "day": 4,
+    "title": "对抗攻防评估",
+    "story": "评估模型鲁棒性。",
+    "content_md": "## 学习内容\n\n对抗攻防评估\n\n## 实践任务\n\n对模型实施攻击→防御加固→鲁棒性评估",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "鲁棒性",
+      "hint": "完成鲁棒性评估"
+    },
+    "exp_reward": 100,
+    "coin_reward": 45,
+    "skill_point_reward": 1,
+    "difficulty": 5,
+    "estimated_minutes": 120,
+    "category": "综合"
+  },
+  {
+    "id": 159,
+    "week": 23,
+    "day": 5,
+    "title": "系统集成",
+    "story": "集成所有组件。",
+    "content_md": "## 学习内容\n\n系统集成\n\n## 实践任务\n\n模型→API→前端/仪表盘→测试",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "集成",
+      "hint": "完成系统集成"
+    },
+    "exp_reward": 100,
+    "coin_reward": 45,
+    "skill_point_reward": 1,
+    "difficulty": 5,
+    "estimated_minutes": 120,
+    "category": "综合"
+  },
+  {
+    "id": 160,
+    "week": 23,
+    "day": 6,
+    "title": "文档与演示准备",
+    "story": "准备项目文档。",
+    "content_md": "## 学习内容\n\n文档与演示准备\n\n## 实践任务\n\n技术报告/部署文档/演示视频",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "文档",
+      "hint": "完成项目文档"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "综合"
+  },
+  {
+    "id": 161,
+    "week": 23,
+    "day": 7,
+    "title": "项目提测 & Review",
+    "story": "第二十三周收官！提交项目Review。",
+    "content_md": "## 学习内容\n\n项目提测 & Review\n\n## 实践任务\n\n代码Review+安全测试+性能压测+修复",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "Review",
+      "hint": "完成项目Review"
+    },
+    "exp_reward": 100,
+    "coin_reward": 45,
+    "skill_point_reward": 1,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "综合"
+  },
+  {
+    "id": 162,
+    "week": 24,
+    "day": 1,
+    "title": "项目Bug修复与优化",
+    "story": "根据Review意见修复问题。",
+    "content_md": "## 学习内容\n\n项目Bug修复与优化\n\n## 实践任务\n\n根据Review意见修复问题，性能优化",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "修复",
+      "hint": "完成Bug修复"
+    },
+    "exp_reward": 80,
+    "coin_reward": 35,
+    "skill_point_reward": 0,
+    "difficulty": 3,
+    "estimated_minutes": 75,
+    "category": "综合"
+  },
+  {
+    "id": 163,
+    "week": 24,
+    "day": 2,
+    "title": "项目答辩准备",
+    "story": "准备答辩材料。",
+    "content_md": "## 学习内容\n\n项目答辩准备\n\n## 实践任务\n\n整理项目亮点、技术难点、商业价值",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "答辩",
+      "hint": "完成答辩准备"
+    },
+    "exp_reward": 70,
+    "coin_reward": 30,
+    "skill_point_reward": 0,
+    "difficulty": 2,
+    "estimated_minutes": 60,
+    "category": "综合"
+  },
+  {
+    "id": 164,
+    "week": 24,
+    "day": 3,
+    "title": "AI安全前沿论文研读",
+    "story": "阅读顶会论文。",
+    "content_md": "## 学习内容\n\nAI安全前沿论文研读\n\n## 实践任务\n\n阅读近1年AI安全顶会论文（S&P/CCS/NDSS/Usenix）",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "论文",
+      "hint": "阅读前沿论文"
+    },
+    "exp_reward": 70,
+    "coin_reward": 30,
+    "skill_point_reward": 0,
+    "difficulty": 2,
+    "estimated_minutes": 60,
+    "category": "综合"
+  },
+  {
+    "id": 165,
+    "week": 24,
+    "day": 4,
+    "title": "安全AI伦理与治理",
+    "story": "学习AI治理法规。",
+    "content_md": "## 学习内容\n\n安全AI伦理与治理（AI治理框架/合规/负责任AI）\n\n## 实践任务\n\n学习NIST AI RMF/EU AI Act/中国AI治理法规",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "治理",
+      "hint": "学习AI治理"
+    },
+    "exp_reward": 60,
+    "coin_reward": 25,
+    "skill_point_reward": 0,
+    "difficulty": 1,
+    "estimated_minutes": 45,
+    "category": "综合"
+  },
+  {
+    "id": 166,
+    "week": 24,
+    "day": 5,
+    "title": "职业规划与技能地图",
+    "story": "绘制个人技能雷达图。",
+    "content_md": "## 学习内容\n\n职业规划与技能地图\n\n## 实践任务\n\n绘制个人AI安全技能雷达图，制定下一步方向",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "雷达图",
+      "hint": "绘制技能雷达图"
+    },
+    "exp_reward": 60,
+    "coin_reward": 25,
+    "skill_point_reward": 0,
+    "difficulty": 1,
+    "estimated_minutes": 45,
+    "category": "综合"
+  },
+  {
+    "id": 167,
+    "week": 24,
+    "day": 6,
+    "title": "简历与作品集整理",
+    "story": "整理作品集。",
+    "content_md": "## 学习内容\n\n简历与作品集整理\n\n## 实践任务\n\n整理GitHub项目、写技术博客、更新简历",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "简历",
+      "hint": "整理简历"
+    },
+    "exp_reward": 60,
+    "coin_reward": 25,
+    "skill_point_reward": 0,
+    "difficulty": 1,
+    "estimated_minutes": 45,
+    "category": "综合"
+  },
+  {
+    "id": 168,
+    "week": 24,
+    "day": 7,
+    "title": "毕业总结",
+    "story": "恭喜完成24周训练营！",
+    "content_md": "## 学习内容\n\n毕业总结\n\n## 实践任务\n\n24周回顾、能力评估、下阶段规划、毕业证书自测",
+    "check_pattern": {
+      "type": "contains",
+      "pattern": "毕业",
+      "hint": "完成毕业总结"
+    },
+    "exp_reward": 200,
+    "coin_reward": 100,
+    "skill_point_reward": 1,
+    "difficulty": 4,
+    "estimated_minutes": 90,
+    "category": "综合"
+  }
+]
